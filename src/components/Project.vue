@@ -111,13 +111,9 @@ const projects = ref([
 
   {
     id: '01',
-
-    image: 'public/perpus.png',
-
+    image: '/perpus.png', // Hapus kata "public"
     title: 'MyPerpus Yadika',
-
     desc: 'Sistem perpustakaan berbasis web untuk membantu pengelolaan dan akses informasi perpustakaan.',
-
     tools: [
       'HTML',
       'CSS',
@@ -126,51 +122,35 @@ const projects = ref([
       'GitHub',
       'Vercel'
     ],
-
     year: '2026',
-
     link: 'https://myperpus-yadika.vercel.app/'
   },
 
-
   {
     id: '02',
-
-    image: 'public/download.png',
-
+    image: '/download.png', // Hapus kata "public"
     title: 'Presensi Siswa Dashboard',
-
     desc: 'Sistem absensi dan dashboard manajemen siswa dengan interface yang clean dan mudah digunakan.',
-
     tools: [
       'PHP Native',
       'Bootstrap',
       'MySQL'
     ],
-
     year: '2026',
-
     link: '#'
   },
 
-
   {
     id: '03',
-
-    image: '/projects/tera.png',
-
+    image: '/projects/tera.png', // Ini sudah benar asalkan file tera.png ada di dalam folder public/projects/
     title: 'Tera Mobile Branding',
-
     desc: 'Brand identity dan desain logo untuk merk handphone fiktif "Tera".',
-
     tools: [
       'Canva',
       'UI/UX',
       'Graphic Design'
     ],
-
     year: '2026',
-
     link: '#'
   }
 
